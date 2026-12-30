@@ -26,6 +26,8 @@ Adapted from Nebius's deep research cookbook, using Gemini.
 
 \- News summaries can be wrong or outdated. Check the sources.
 
+\- Backtest on RELIANCE.NS (30 Dec 2026): 21 breaches in 245 days (8.6% vs 5% expected).
+
 
 
 For learning only, not investment advice.
